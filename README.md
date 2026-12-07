@@ -15,10 +15,8 @@
 ## 👩‍💻 About me
 
 I'm a Data Engineer with a B.Sc. in Computer Science & AI. I build batch and streaming pipelines that turn raw data into
-clean, tested data people can trust, and the cloud infrastructure and CI/CD that keep them running. Right now I lead a
-5-person team at **DataPath** building **Flowcast**, a traffic and weather analytics platform on Microsoft Azure, and I'm
-a Data Engineering Intern at **Fixed Misr**, working on the DataSentinel data quality platform.
-I'm open to **Data Engineering** and **DevOps / Cloud** roles.
+clean, tested data people can trust, and the cloud infrastructure and CI/CD that keep them running.
+I'm open to **Data Engineering** , **Data Analyst** and **DevOps / Cloud** roles.
 
 ---
 
